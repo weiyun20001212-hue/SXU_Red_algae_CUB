@@ -1,0 +1,391 @@
+IQ-TREE multicore version 2.0.7 for Linux 64-bit built Apr  1 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams.
+
+Host:    localhost (AVX2, FMA3, 15 GB RAM)
+Command: iqtree2 -s trimmed_MMMafft_sz_Phylogenetic.fasta -m MFP -bb 1000 -alrt 1000 -nt AUTO
+Seed:    256712 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 27 11:34:25 2026
+Kernel:  AVX+FMA - auto-detect threads (18 CPU cores detected)
+
+Reading alignment file trimmed_MMMafft_sz_Phylogenetic.fasta ... Fasta format detected
+Alignment most likely contains DNA/RNA sequences
+Alignment has 61 sequences with 85989 columns, 47151 distinct patterns
+51447 parsimony-informative, 4571 singleton sites, 29971 constant sites
+                                                 Gap/Ambiguity  Composition  p-value
+   1  KY033529_Sheathia_arcuata                          0.00%    failed      0.00%
+   2  NC_035231_Sheathia_arcuata                         0.00%    failed      0.00%
+   3  taiwan_Sheathia_extracted                          0.41%    failed      0.00%
+   4  MN509464_Lympha_mucosa                             0.08%    failed      0.00%
+   5  MN905507_Batrachospermum_sp                        0.01%    failed      0.00%
+   6  KX284725_Kumanoa_americana                         0.01%    failed      0.00%
+   7  NC_031178_Kumanoa_americana                        0.01%    failed      0.00%
+   8  MK641509_Kumanoa_mahlacensis                       0.21%    failed      0.00%
+   9  MH026108_Balbiania_investiens                      0.01%    failed      0.00%
+  10  NC_042171_Balbiania_investiens                     0.01%    failed      0.00%
+  11  AB807662                                           0.00%    failed      0.00%
+  12  MN967052                                           0.20%    failed      0.00%
+  13  NC_046495_Palmaria_decipiens                       0.20%    failed      0.00%
+  14  KX284726                                           0.00%    failed      0.00%
+  15  NC_031147_Palmaria_palmata                         0.00%    failed      0.00%
+  16  MH026107                                           0.02%    failed      0.02%
+  17  NC_042170_Acrochaetium_secundatum                  0.02%    failed      0.02%
+  18  NC_084290_Rhodochorton_tenue                       0.02%    failed      0.00%
+  19  OR608737                                           0.02%    failed      0.00%
+  20  LC537912                                           0.02%    failed      0.00%
+  21  NC_080230_Nemalion_vermiculare_merged              0.00%    failed      0.00%
+  22  OQ784247                                           0.00%    failed      0.00%
+  23  LT622871                                           0.00%    failed      0.00%
+  24  LT622870                                           0.00%    passed     66.47%
+  25  NC_031662_Liagoropsis_maxima_merged                0.00%    passed     66.47%
+  26  LT622862                                           0.00%    passed     24.42%
+  27  LT622876                                           0.00%    passed     24.42%
+  28  NC_031654_Helminthora_furcellata_merged            0.00%    passed     24.42%
+  29  LT622872                                           0.01%    failed      0.01%
+  30  NC_031663_Neoizziella_asiatica_merged              0.01%    failed      0.01%
+  31  LT622874                                           0.00%    passed     66.69%
+  32  NC_031665_Titanophycus_setchellii_merged           0.00%    passed     66.69%
+  33  LT622868                                           0.00%    failed      0.00%
+  34  NC_031660_Izziella_formosana_merged                0.00%    failed      0.00%
+  35  LT622869                                           0.00%    failed      0.00%
+  36  NC_031661_Liagora_harveyana_merged                 0.00%    failed      0.00%
+  37  LT622877                                           0.00%    failed      0.00%
+  38  NC_031667_Liagora_brachyclada_merged               0.00%    failed      0.00%
+  39  LT622867                                           0.00%    passed      5.25%
+  40  NC_031659_Hommersandiophycus_borowitzkae_merged    0.00%    passed      5.25%
+  41  LT622878                                           0.01%    failed      0.05%
+  42  NC_031668_Trichogloeopsis_pedicellata_merged       0.01%    failed      0.05%
+  43  LT622863                                           0.00%    failed      0.00%
+  44  NC_031655_Dermonema_virens_merged                  0.00%    failed      0.00%
+  45  LT622866                                           0.00%    passed      7.36%
+  46  NC_031658_Helminthocladia_australis_merged         0.00%    passed      7.36%
+  47  LT622864                                           0.01%    failed      0.00%
+  48  NC_031656_Dichotomaria_marginata_merged            0.01%    failed      0.00%
+  49  LT622865                                           0.02%    failed      0.00%
+  50  NC_031657_Galaxaura_rugosa_merged                  0.02%    failed      0.00%
+  51  LT622873                                           0.01%    failed      0.00%
+  52  NC_031664_Scinaia_undulata_merged                  0.01%    failed      0.00%
+  53  LT622875                                           0.09%    failed      0.00%
+  54  NC_031666_Yamadaella_caenomyce_merged              0.09%    failed      0.00%
+  55  KX284714                                           0.00%    failed      0.00%
+  56  NC_031171_Thorea_hispida_merged                    0.00%    failed      0.00%
+  57  KY083065                                           0.30%    failed      0.00%
+  58  MN909954                                           0.14%    failed      0.00%
+  59  KC517072                                           0.08%    failed      0.00%
+  60  NC_000925_Porphyra_purpurea                        0.09%    failed      0.00%
+  61  CDS_szyc                                          52.16%    failed      0.00%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                                              0.89%  50 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: NC_035231_Sheathia_arcuata is identical to KY033529_Sheathia_arcuata but kept for subsequent analysis
+NOTE: NC_031178_Kumanoa_americana is identical to KX284725_Kumanoa_americana but kept for subsequent analysis
+NOTE: NC_042171_Balbiania_investiens is identical to MH026108_Balbiania_investiens but kept for subsequent analysis
+NOTE: NC_046495_Palmaria_decipiens is identical to MN967052 but kept for subsequent analysis
+NOTE: NC_031147_Palmaria_palmata is identical to KX284726 but kept for subsequent analysis
+NOTE: NC_042170_Acrochaetium_secundatum is identical to MH026107 but kept for subsequent analysis
+NOTE: OR608737 is identical to NC_084290_Rhodochorton_tenue but kept for subsequent analysis
+NOTE: OQ784247 is identical to NC_080230_Nemalion_vermiculare_merged but kept for subsequent analysis
+NOTE: NC_031662_Liagoropsis_maxima_merged is identical to LT622870 but kept for subsequent analysis
+NOTE: LT622876 is identical to LT622862 but kept for subsequent analysis
+NOTE: NC_031663_Neoizziella_asiatica_merged is identical to LT622872 but kept for subsequent analysis
+NOTE: NC_031665_Titanophycus_setchellii_merged is identical to LT622874 but kept for subsequent analysis
+NOTE: NC_031660_Izziella_formosana_merged is identical to LT622868 but kept for subsequent analysis
+NOTE: NC_031661_Liagora_harveyana_merged is identical to LT622869 but kept for subsequent analysis
+NOTE: NC_031667_Liagora_brachyclada_merged is identical to LT622877 but kept for subsequent analysis
+NOTE: NC_031659_Hommersandiophycus_borowitzkae_merged is identical to LT622867 but kept for subsequent analysis
+NOTE: NC_031668_Trichogloeopsis_pedicellata_merged is identical to LT622878 but kept for subsequent analysis
+NOTE: NC_031655_Dermonema_virens_merged is identical to LT622863 but kept for subsequent analysis
+NOTE: NC_031658_Helminthocladia_australis_merged is identical to LT622866 but kept for subsequent analysis
+NOTE: NC_031656_Dichotomaria_marginata_merged is identical to LT622864 but kept for subsequent analysis
+NOTE: NC_031657_Galaxaura_rugosa_merged is identical to LT622865 but kept for subsequent analysis
+NOTE: NC_031664_Scinaia_undulata_merged is identical to LT622873 but kept for subsequent analysis
+NOTE: NC_031666_Yamadaella_caenomyce_merged is identical to LT622875 but kept for subsequent analysis
+NOTE: NC_031171_Thorea_hispida_merged is identical to KX284714 but kept for subsequent analysis
+NOTE: 1 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: NC_031654_Helminthora_furcellata_merged (identical to LT622862) is ignored but added at the end
+Alignment was printed to trimmed_MMMafft_sz_Phylogenetic.fasta.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to trimmed_MMMafft_sz_Phylogenetic.fasta.uniqueseq.phy
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.149 seconds
+Measuring multi-threading efficiency up to 18 CPU cores
+Increase to 10 rounds for branch lengths
+4 trees examined
+Threads: 1 / Time: 19.266 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -2849319
+Threads: 2 / Time: 11.699 sec / Speedup: 1.647 / Efficiency: 82% / LogL: -2849319
+Threads: 3 / Time: 9.015 sec / Speedup: 2.137 / Efficiency: 71% / LogL: -2849319
+Threads: 4 / Time: 7.480 sec / Speedup: 2.576 / Efficiency: 64% / LogL: -2849319
+Threads: 5 / Time: 7.962 sec / Speedup: 2.420 / Efficiency: 48% / LogL: -2849319
+BEST NUMBER OF THREADS: 4
+
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -1421326.968
+2. Current log-likelihood: -1421324.837
+Optimal log-likelihood: -1421324.038
+Rate parameters:  A-C: 6.31554  A-G: 7.63167  A-T: 1.41229  C-G: 2.86769  C-T: 17.14295  G-T: 1.00000
+Base frequencies:  A: 0.355  C: 0.153  G: 0.191  T: 0.301
+Proportion of invariable sites: 0.248
+Gamma shape alpha: 0.601
+Parameters optimization took 2 rounds (2.111 sec)
+Time for fast ML tree search: 32.515 seconds
+
+NOTE: ModelFinder requires 1097 MB RAM!
+ModelFinder will test up to 286 DNA models (sample size: 85989) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GTR+F         1597144.375  125 3194538.749  3194539.116  3195708.996
+  2  GTR+F+I       1482699.453  126 2965650.906  2965651.279  2966830.515
+  3  GTR+F+G4      1424190.972  126 2848633.944  2848634.316  2849813.552
+  4  GTR+F+I+G4    1421324.153  127 2842902.307  2842902.686  2844091.278
+  5  GTR+F+R2      1451365.345  127 2902984.690  2902985.069  2904173.661
+  6  GTR+F+R3      1431987.291  129 2864232.583  2864232.973  2865440.277
+  7  GTR+F+R4      1425858.686  131 2851979.372  2851979.774  2853205.790
+  8  GTR+F+R5      1423650.631  133 2847567.261  2847567.677  2848812.404
+  9  GTR+F+R6      1422237.961  135 2844745.923  2844746.350  2846009.789
+ 10  GTR+F+R7      1421559.113  137 2843392.226  2843392.666  2844674.816
+ 11  GTR+F+R8      1421202.455  139 2842682.910  2842683.363  2843984.225
+ 12  GTR+F+R9      1420932.235  141 2842146.469  2842146.936  2843466.508
+ 13  GTR+F+R10     1420742.797  143 2841771.594  2841772.073  2843110.356
+ 26  SYM+R10       1445773.363  140 2891826.726  2891827.186  2893137.402
+ 39  TVM+F+R10     1423941.526  142 2848167.053  2848167.526  2849496.453
+ 52  TVMe+R10      1446010.049  139 2892298.099  2892298.552  2893599.413
+ 65  TIM3+F+R10    1422078.196  141 2844438.392  2844438.858  2845758.430
+ 78  TIM3e+R10     1459829.117  138 2919934.234  2919934.680  2921226.186
+ 91  TIM2+F+R10    1425998.631  141 2852279.261  2852279.728  2853599.300
+104  TIM2e+R10     1448779.234  138 2897834.467  2897834.914  2899126.420
+117  TIM+F+R10     1427656.486  141 2855594.971  2855595.438  2856915.010
+130  TIMe+R10      1454351.440  138 2908978.881  2908979.328  2910270.833
+143  TPM3u+F+R10   1424869.094  140 2850018.188  2850018.648  2851328.864
+156  TPM3+F+R10    1424869.104  140 2850018.208  2850018.668  2851328.885
+169  TPM2u+F+R10   1428241.836  140 2856763.672  2856764.132  2858074.349
+182  TPM2+F+R10    1428241.839  140 2856763.678  2856764.137  2858074.354
+195  K3Pu+F+R10    1429436.745  140 2859153.489  2859153.949  2860464.166
+208  K3P+R10       1454761.345  137 2909796.690  2909797.130  2911079.280
+221  TN+F+R10      1428047.195  140 2856374.390  2856374.850  2857685.066
+234  TNe+R10       1460854.285  137 2921982.571  2921983.011  2923265.161
+247  HKY+F+R10     1429909.776  139 2860097.553  2860098.006  2861398.867
+260  K2P+R10       1461276.658  136 2922825.316  2922825.750  2924098.544
+273  F81+F+R10     1472100.842  138 2944477.684  2944478.131  2945769.637
+286  JC+R10        1481604.571  135 2963479.141  2963479.569  2964743.008
+Akaike Information Criterion:           GTR+F+R10
+Corrected Akaike Information Criterion: GTR+F+R10
+Bayesian Information Criterion:         GTR+F+R10
+Best-fit model: GTR+F+R10 chosen according to BIC
+
+All model information printed to trimmed_MMMafft_sz_Phylogenetic.fasta.model.gz
+CPU time for ModelFinder: 34922.814 seconds (9h:42m:2s)
+Wall-clock time for ModelFinder: 8818.816 seconds (2h:26m:58s)
+Generating 1000 samples for ultrafast bootstrap (seed: 256712)...
+
+NOTE: 1097 MB RAM (1 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -1420742.797
+2. Current log-likelihood: -1420718.808
+3. Current log-likelihood: -1420705.077
+4. Current log-likelihood: -1420692.937
+5. Current log-likelihood: -1420682.494
+6. Current log-likelihood: -1420672.975
+7. Current log-likelihood: -1420664.405
+8. Current log-likelihood: -1420657.422
+9. Current log-likelihood: -1420651.136
+10. Current log-likelihood: -1420644.426
+11. Current log-likelihood: -1420638.221
+12. Current log-likelihood: -1420633.059
+13. Current log-likelihood: -1420627.773
+14. Current log-likelihood: -1420622.712
+15. Current log-likelihood: -1420617.968
+16. Current log-likelihood: -1420613.526
+17. Current log-likelihood: -1420609.596
+18. Current log-likelihood: -1420605.812
+19. Current log-likelihood: -1420602.247
+20. Current log-likelihood: -1420599.131
+21. Current log-likelihood: -1420596.042
+22. Current log-likelihood: -1420593.341
+23. Current log-likelihood: -1420590.722
+24. Current log-likelihood: -1420588.277
+25. Current log-likelihood: -1420585.881
+26. Current log-likelihood: -1420583.812
+27. Current log-likelihood: -1420581.854
+28. Current log-likelihood: -1420579.931
+29. Current log-likelihood: -1420578.301
+30. Current log-likelihood: -1420576.811
+31. Current log-likelihood: -1420575.435
+32. Current log-likelihood: -1420574.222
+33. Current log-likelihood: -1420573.030
+34. Current log-likelihood: -1420571.842
+35. Current log-likelihood: -1420570.714
+36. Current log-likelihood: -1420569.762
+37. Current log-likelihood: -1420568.868
+38. Current log-likelihood: -1420567.935
+39. Current log-likelihood: -1420567.138
+40. Current log-likelihood: -1420566.321
+41. Current log-likelihood: -1420565.537
+42. Current log-likelihood: -1420564.838
+43. Current log-likelihood: -1420564.268
+44. Current log-likelihood: -1420563.749
+45. Current log-likelihood: -1420563.272
+46. Current log-likelihood: -1420562.869
+47. Current log-likelihood: -1420562.502
+48. Current log-likelihood: -1420561.978
+49. Current log-likelihood: -1420561.517
+50. Current log-likelihood: -1420561.021
+51. Current log-likelihood: -1420560.730
+52. Current log-likelihood: -1420560.480
+53. Current log-likelihood: -1420560.271
+54. Current log-likelihood: -1420559.921
+55. Current log-likelihood: -1420559.679
+56. Current log-likelihood: -1420559.442
+57. Current log-likelihood: -1420559.212
+58. Current log-likelihood: -1420559.013
+59. Current log-likelihood: -1420558.801
+60. Current log-likelihood: -1420558.628
+61. Current log-likelihood: -1420558.422
+62. Current log-likelihood: -1420558.232
+63. Current log-likelihood: -1420557.941
+64. Current log-likelihood: -1420557.754
+65. Current log-likelihood: -1420557.555
+66. Current log-likelihood: -1420557.358
+67. Current log-likelihood: -1420557.198
+68. Current log-likelihood: -1420556.990
+69. Current log-likelihood: -1420556.811
+70. Current log-likelihood: -1420556.631
+71. Current log-likelihood: -1420556.486
+72. Current log-likelihood: -1420556.316
+73. Current log-likelihood: -1420556.200
+74. Current log-likelihood: -1420556.021
+75. Current log-likelihood: -1420555.878
+76. Current log-likelihood: -1420555.703
+77. Current log-likelihood: -1420555.555
+78. Current log-likelihood: -1420555.388
+79. Current log-likelihood: -1420555.255
+80. Current log-likelihood: -1420555.113
+81. Current log-likelihood: -1420554.974
+82. Current log-likelihood: -1420554.874
+83. Current log-likelihood: -1420554.770
+84. Current log-likelihood: -1420554.615
+85. Current log-likelihood: -1420554.483
+86. Current log-likelihood: -1420554.328
+87. Current log-likelihood: -1420554.197
+Optimal log-likelihood: -1420554.087
+Rate parameters:  A-C: 6.06704  A-G: 7.63996  A-T: 1.43730  C-G: 2.84984  C-T: 16.50920  G-T: 1.00000
+Base frequencies:  A: 0.355  C: 0.153  G: 0.191  T: 0.301
+Site proportion and rates:  (0.416,0.022) (0.035,0.245) (0.012,0.245) (0.012,0.245) (0.050,0.246) (0.056,0.550) (0.091,0.956) (0.117,0.978) (0.118,2.398) (0.094,4.767)
+Parameters optimization took 87 rounds (1181.880 sec)
+Computing ML distances based on estimated model parameters... 3.293 sec
+Computing BIONJ tree...
+0.045 seconds
+Log-likelihood of BIONJ tree: -1420534.877
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 27.739 second
+Computing log-likelihood of 98 initial trees ... 79.850 seconds
+Current best score: -1420534.877
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -1420531.903
+Iteration 10 / LogL: -1420565.422 / Time: 0h:25m:18s
+Iteration 20 / LogL: -1420551.325 / Time: 0h:28m:26s
+Finish initializing candidate tree set (4)
+Current best tree score: -1420531.903 / CPU time: 513.507
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -1420593.104 / Time: 0h:31m:36s (1h:17m:22s left)
+Iteration 40 / LogL: -1420582.225 / Time: 0h:34m:23s (0h:53m:47s left)
+Iteration 50 / LogL: -1420608.113 / Time: 0h:37m:1s (0h:38m:32s left)
+Log-likelihood cutoff on original alignment: -1420592.717
+Iteration 60 / LogL: -1420638.957 / Time: 0h:40m:6s (0h:27m:52s left)
+Iteration 70 / LogL: -1420555.693 / Time: 0h:43m:28s (0h:19m:31s left)
+Iteration 80 / LogL: -1420532.434 / Time: 0h:46m:37s (0h:12m:23s left)
+Iteration 90 / LogL: -1420782.058 / Time: 0h:49m:48s (0h:6m:9s left)
+Iteration 100 / LogL: -1420554.992 / Time: 0h:53m:0s (0h:0m:32s left)
+Log-likelihood cutoff on original alignment: -1420590.756
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:53m:45s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -1420531.903
+2. Current log-likelihood: -1420531.785
+3. Current log-likelihood: -1420531.619
+4. Current log-likelihood: -1420531.493
+5. Current log-likelihood: -1420531.332
+6. Current log-likelihood: -1420531.189
+7. Current log-likelihood: -1420531.052
+8. Current log-likelihood: -1420530.912
+9. Current log-likelihood: -1420530.800
+10. Current log-likelihood: -1420530.682
+11. Current log-likelihood: -1420530.554
+12. Current log-likelihood: -1420530.445
+13. Current log-likelihood: -1420530.378
+14. Current log-likelihood: -1420530.271
+15. Current log-likelihood: -1420530.177
+16. Current log-likelihood: -1420530.062
+17. Current log-likelihood: -1420529.961
+18. Current log-likelihood: -1420529.948
+19. Current log-likelihood: -1420529.892
+20. Current log-likelihood: -1420529.810
+21. Current log-likelihood: -1420529.762
+22. Current log-likelihood: -1420529.550
+23. Current log-likelihood: -1420529.421
+24. Current log-likelihood: -1420529.325
+25. Current log-likelihood: -1420529.244
+26. Current log-likelihood: -1420529.231
+27. Current log-likelihood: -1420529.200
+28. Current log-likelihood: -1420529.120
+29. Current log-likelihood: -1420529.050
+30. Current log-likelihood: -1420529.005
+31. Current log-likelihood: -1420528.930
+32. Current log-likelihood: -1420528.853
+33. Current log-likelihood: -1420528.820
+34. Current log-likelihood: -1420528.761
+35. Current log-likelihood: -1420528.741
+36. Current log-likelihood: -1420528.678
+37. Current log-likelihood: -1420528.648
+38. Current log-likelihood: -1420528.577
+39. Current log-likelihood: -1420528.514
+Optimal log-likelihood: -1420528.504
+Rate parameters:  A-C: 6.13522  A-G: 7.69827  A-T: 1.44216  C-G: 2.88903  C-T: 16.68529  G-T: 1.00000
+Base frequencies:  A: 0.355  C: 0.153  G: 0.191  T: 0.301
+Site proportion and rates:  (0.413,0.021) (0.034,0.236) (0.011,0.236) (0.012,0.236) (0.049,0.237) (0.061,0.528) (0.090,0.948) (0.118,0.992) (0.118,2.419) (0.093,4.781)
+Parameters optimization took 39 rounds (233.641 sec)
+BEST SCORE FOUND : -1420528.504
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+26.618 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file trimmed_MMMafft_sz_Phylogenetic.fasta.splits.nex
+Total tree length: 10.745
+
+Total number of iterations: 102
+CPU time used for tree search: 8055.783 sec (2h:14m:15s)
+Wall-clock time used for tree search: 2032.928 sec (0h:33m:52s)
+Total CPU time used: 13817.556 sec (3h:50m:17s)
+Total wall-clock time used: 3486.371 sec (0h:58m:6s)
+
+Computing bootstrap consensus tree...
+Reading input file trimmed_MMMafft_sz_Phylogenetic.fasta.splits.nex...
+60 taxa and 128 splits.
+Consensus tree written to trimmed_MMMafft_sz_Phylogenetic.fasta.contree
+Reading input trees file trimmed_MMMafft_sz_Phylogenetic.fasta.contree
+Log-likelihood of consensus tree: -1420533.402
+
+Analysis results written to: 
+  IQ-TREE report:                trimmed_MMMafft_sz_Phylogenetic.fasta.iqtree
+  Maximum-likelihood tree:       trimmed_MMMafft_sz_Phylogenetic.fasta.treefile
+  Likelihood distances:          trimmed_MMMafft_sz_Phylogenetic.fasta.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          trimmed_MMMafft_sz_Phylogenetic.fasta.splits.nex
+  Consensus tree:                trimmed_MMMafft_sz_Phylogenetic.fasta.contree
+  Screen log file:               trimmed_MMMafft_sz_Phylogenetic.fasta.log
+
+Date and Time: Sun Dec 27 14:59:47 2026
