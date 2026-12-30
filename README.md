@@ -6,11 +6,10 @@ This repository contains the custom scripts, datasets, and supporting files used
 Repository structure
 01_scripts/: Custom scripts and commands used for CDS extraction, filtering, codon usage analysis and clustering analysis.
 02_gene_identifiers/: Species information, GenBank accession numbers, filtered gene identifiers, and lists of shared genes.
-03_CDS_datasets/: Filtered CDS datasets and matched-CDS datasets used in the original and sensitivity analyses.
-04_alignments/: Sequence alignments used for phylogenetic analysis.
-05_model_files/: Model selection reports and relevant analysis logs.
-06_tree_outputs/: Phylogenetic trees and clustering outputs.
-07_analysis_results/: Codon usage statistics, clustering results, and sensitivity analysis outputs.
+03_tree_outputs/: Phylogenetic trees and clustering outputs.
+04_Neutrality plot/: Neutrality plot regression statistics.
+05_CDS_datasets/: Filtered CDS datasets and matched-CDS datasets used in the original and sensitivity analysis results.
+
 Data sources
 The chloroplast genome generated in this study is available in GenBank under accession number PX857348.
 The corresponding sequencing reads are available in the NCBI Sequence Read Archive (SRA) under accession number SRR42570461, associated with BioProject PRJNA1584220.
@@ -28,6 +27,44 @@ The scripts should be executed using the corresponding input datasets and parame
 Citation
 If you use the scripts or datasets in this repository, please cite the associated manuscript and the archived repository version.
 Archived version: https://doi.org/10.5281/zenodo.XXXXXXX
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
         
         
         
